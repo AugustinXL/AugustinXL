@@ -23,7 +23,7 @@ Sou estudante de **Ciência da Computação na Universidade Católica de Brasíl
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Projetos Acadêmicos
 
 ### 📱 Organiza
 
